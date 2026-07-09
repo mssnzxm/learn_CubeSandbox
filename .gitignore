@@ -2,6 +2,7 @@ node_modules/
 .vitepress/cache/
 .vitepress/dist/
 .DS_Store
-npm-debug.log*
-pnpm-debug.log*
-yarn-debug.log*
+*.log
+*.tmp
+.wrangler/
+.dev.vars
