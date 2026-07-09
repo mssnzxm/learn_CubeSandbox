@@ -1,7 +1,0 @@
-name = "learn-cubesandbox"
-
-# Cloudflare Pages 静态站点部署配置
-# 本配置用于 wrangler pages deploy 命令读取部署产物目录。
-# 注意：这是静态站点，请使用 npm run deploy:pages（即 wrangler pages deploy），
-# 切勿使用 wrangler deploy（那是 Cloudflare Workers 的部署命令）。
-pages_build_output_dir = ".vitepress/dist"
