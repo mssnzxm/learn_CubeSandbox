@@ -1,3 +1,6 @@
 name = "learn-cubesandbox"
+
+# This config is for Cloudflare Pages / `wrangler pages deploy`.
+# Do not deploy this static site with `wrangler deploy`, which is for Workers.
 pages_build_output_dir = ".vitepress/dist"
 compatibility_date = "2026-07-09"

@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vitepress dev --host 0.0.0.0",
     "build": "vitepress build",
-    "preview": "vitepress preview --host 0.0.0.0"
+    "preview": "vitepress preview --host 0.0.0.0",
+    "deploy:pages": "wrangler pages deploy .vitepress/dist --project-name learn-cubesandbox"
   },
   "devDependencies": {
     "mermaid": "^11.13.0",

@@ -38,13 +38,17 @@ npm run build
 | Build output directory | `.vitepress/dist` |
 | Root directory | `/` |
 | Node.js version | `20` |
+| Deploy command | 留空 |
+
+> [!WARNING]
+> 不要把 Deploy command 配成 `npx wrangler deploy`。这是 Cloudflare Workers 的部署命令，不适用于 Pages 静态站；Cloudflare Pages 在执行完 `npm run build` 后会自动发布 `.vitepress/dist`。
 
 如果使用 Wrangler 手动部署：
 
 ```bash
 npm install
 npm run build
-npx wrangler pages deploy .vitepress/dist --project-name learn-cubesandbox
+npm run deploy:pages
 ```
 
 ## 内容来源
