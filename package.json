@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vitepress dev --host 0.0.0.0",
     "build": "vitepress build",
-    "preview": "vitepress preview --host 0.0.0.0"
+    "preview": "vitepress preview --host 0.0.0.0",
+    "deploy:worker": "npm run build && npx wrangler deploy"
   },
   "engines": {
     "node": ">=20"
