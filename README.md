@@ -28,44 +28,24 @@ npm run build
 .vitepress/dist
 ```
 
-## Cloudflare Pages 部署
+## Cloudflare Pages Git 部署
 
-支持两种部署方式，任选其一。**推荐使用方式一（Git 集成）**，配置一次后推送代码即可自动部署。
+本项目按纯静态 VitePress 站点部署，推荐只使用 Cloudflare dashboard 的 Git 集成：Cloudflare 连接 GitHub 仓库后，每次推送到生产分支都会自动安装依赖、执行构建并发布 `.vitepress/dist`。
 
-### 方式一：Cloudflare Pages Git 集成（推荐）
-
-在 Cloudflare Pages 连接本仓库后，使用以下配置：
+在 Cloudflare Pages 创建项目时使用以下配置：
 
 | 配置项 | 值 |
 | --- | --- |
 | Framework preset | `VitePress` |
+| Production branch | `main` |
 | Build command | `npm run build` |
 | Build output directory | `.vitepress/dist` |
-| Root directory | `/` |
-| Node.js version | `20` |
+| Root directory | 独立仓库留空或 `/`；如果从 CubeSandbox monorepo 部署，则填 `learn_CubeSandbox` |
+| Node.js version | `20`，本目录的 `.nvmrc` 已固定 |
+| Install command | 留空使用 Cloudflare 默认安装；需要锁定依赖时可填 `npm ci` |
 
 > [!IMPORTANT]
-> 本仓库**不包含 `wrangler.toml`**。这是刻意为之：Cloudflare Pages 的 Git 集成一旦在仓库中检测到 `wrangler.toml`，就会尝试用 `wrangler deploy`（Cloudflare **Workers** 命令）部署，从而报错：
-> ```
-> It looks like you've run a Workers-specific command in a Pages project.
-> For Pages, please run `wrangler pages deploy` instead.
-> ```
-> 纯静态 Pages 站点不需要 `wrangler.toml`，Cloudflare 在执行完 `npm run build` 后会自动发布 `.vitepress/dist`。**请勿添加 `wrangler.toml`，也请勿在 Build command 中写入任何 `wrangler deploy` 命令。**
-
-### 方式二：Wrangler CLI 手动部署
-
-适合本地构建后直接推送，或在 CI 中部署：
-
-```bash
-npm install
-npm run build
-npm run deploy:pages
-```
-
-`deploy:pages` 脚本等价于 `wrangler pages deploy .vitepress/dist --project-name learn-cubesandbox`，通过命令行参数指定产物目录与项目名，**不需要 `wrangler.toml`**。首次使用需要先执行 `npx wrangler login` 完成 Cloudflare 账号授权。
-
-> [!WARNING]
-> **切勿使用 `wrangler deploy`**。`wrangler deploy` 是 Cloudflare Workers 的部署命令，会把项目当作 Worker 处理并导致部署失败。本仓库是纯静态站点，应使用 `wrangler pages deploy`。
+> 本项目**不需要也不包含 `wrangler.toml`**，`package.json` 中也不保留任何 Wrangler 部署脚本。Cloudflare Pages 的 Git 集成会在构建成功后自动发布静态产物，所以 dashboard 里的 Build command 只写 `npm run build`，不要写 `wrangler deploy` 或 `wrangler pages deploy`。
 
 ## 部署配置文件说明
 
