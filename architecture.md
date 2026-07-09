@@ -115,10 +115,10 @@ CubeSandbox 的安全不是单个开关，而是多层叠加：
 
 ## 推荐阅读顺序
 
-1. [架构概览](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/architecture/overview.md)：官方完整架构页。
-2. [CubeVS 网络模型](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/architecture/network.md)：网络数据面深潜。
-3. [沙箱生命周期](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/lifecycle.md)：理解自动暂停、恢复与状态变化。
-4. [Redis Key 命名规范](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/dev/redis-key-spec.md)：读源码和排障时很有用。
+1. [架构概览](/architecture/overview.md)：官方完整架构页。
+2. [CubeVS 网络模型](/architecture/network.md)：网络数据面深潜。
+3. [沙箱生命周期](/guide/lifecycle.md)：理解自动暂停、恢复与状态变化。
+4. [Redis Key 命名规范](/dev/redis-key-spec.md)：读源码和排障时很有用。
 
 ## 下一步
 

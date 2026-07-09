@@ -11,12 +11,12 @@ CubeSandbox 需要能运行 KVM MicroVM 的 Linux 环境。学习阶段最重要
 
 | 场景 | 推荐方式 | 适合人群 |
 | --- | --- | --- |
-| 普通 x86_64 云服务器，没有 `/dev/kvm` | [PVM 部署](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/pvm-deploy.md) | 快速体验、云上测试。 |
-| 已有支持 KVM 的物理机或裸金属 | [裸金属 / 物理机部署](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/bare-metal-deploy.md) | 性能测试、生产验证。 |
-| 需要多台计算节点 | [多机集群部署](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/multi-node-deploy.md) | 平台团队、容量验证。 |
-| 腾讯云自动化拉起集群 | [腾讯云 Terraform 部署](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/tencentcloud-terraform-deploy.md) | 云上集群试验。 |
-| 只想读代码和本地调试 | [开发环境 QEMU VM](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/dev-environment.md) | 贡献者、源码调试。 |
-| 需要自定义构建产物 | [本地构建部署](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/self-build-deploy.md) | 修改组件、验证 PR。 |
+| 普通 x86_64 云服务器，没有 `/dev/kvm` | [PVM 部署](/guide/pvm-deploy.md) | 快速体验、云上测试。 |
+| 已有支持 KVM 的物理机或裸金属 | [裸金属 / 物理机部署](/guide/bare-metal-deploy.md) | 性能测试、生产验证。 |
+| 需要多台计算节点 | [多机集群部署](/guide/multi-node-deploy.md) | 平台团队、容量验证。 |
+| 腾讯云自动化拉起集群 | [腾讯云 Terraform 部署](/guide/tencentcloud-terraform-deploy.md) | 云上集群试验。 |
+| 只想读代码和本地调试 | [开发环境 QEMU VM](/guide/dev-environment.md) | 贡献者、源码调试。 |
+| 需要自定义构建产物 | [本地构建部署](/guide/self-build-deploy.md) | 修改组件、验证 PR。 |
 
 如果只是学习和写第一个 Agent 示例，优先走快速开始或 PVM；如果你要测真实性能，尽量选择原生 KVM 或裸金属。
 
@@ -42,7 +42,7 @@ PVM 快速体验通常是这四步：
 3. 创建模板。
 4. 用 SDK 创建沙箱并执行代码。
 
-核心命令形态如下，实际部署请以 [快速开始](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/quickstart.md) 为准：
+核心命令形态如下，实际部署请以 [快速开始](/guide/quickstart.md) 为准：
 
 ```bash
 curl -sL https://cnb.cool/CubeSandbox/CubeSandbox/-/git/raw/master/deploy/one-click/online-install.sh \
@@ -83,7 +83,7 @@ ss -lntp | grep 12088 || true
 findmnt /data/cubelet
 ```
 
-如果健康检查不通过，优先看 [部署排障](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/deployment.md)、[本地网段冲突](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/local-network-cidr-conflict.md) 和 [模板排障](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/templates.md)。
+如果健康检查不通过，优先看 [部署排障](/guide/troubleshooting/deployment.md)、[本地网段冲突](/guide/troubleshooting/local-network-cidr-conflict.md) 和 [模板排障](/guide/troubleshooting/templates.md)。
 
 ## 开发环境与生产环境的差异
 

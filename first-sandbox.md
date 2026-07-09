@@ -15,7 +15,7 @@ description: 从模板创建、SDK 环境变量到执行第一段代码，完成
 - WebUI 可访问，默认 `http://<host>:12088`。
 - 至少一个模板处于 `READY` 状态。
 
-如果还没有模板，先按 [快速开始的模板创建步骤](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/quickstart.md#第三步制作模板) 创建一个代码解释器模板。
+如果还没有模板，先按 [快速开始的模板创建步骤](/guide/quickstart.md#第三步制作模板) 创建一个代码解释器模板。
 
 ## 创建模板
 

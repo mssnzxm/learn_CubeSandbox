@@ -35,6 +35,18 @@ description: 面向新用户、Agent 开发者和平台运维者的 CubeSandbox 
 | 9 | [场景与集成](./integrations.md) | 代码解释器、浏览器沙箱、OpenAI Agents、OpenClaw、SWE-bench、host mount 等示例。 |
 | 10 | [源码导读](./code-reading.md) | 仓库结构、主要语言、请求链路源码入口和贡献前的检查清单。 |
 
+## 完整文档地图
+
+学习路线之外，独立站也包含原中文文档的主要栏目：
+
+| 栏目 | 入口 | 内容 |
+| --- | --- | --- |
+| 指南 | [指南总览](/guide/introduction.md) | 快速开始、部署、模板、生命周期、网络、安全代理、WebUI、排障与场景教程。 |
+| 架构 | [架构概览](/architecture/overview.md) | 控制面、数据面、CubeVS 网络模型、CubeEgress 与关键组件协作。 |
+| 开发者 | [开发者文档](/dev/index.md) | Redis Key 命名规范和贡献者参考。 |
+| 博客 | [博客列表](/blog/index.md) | Release 解读、性能基准、网络深潜、快照/克隆/回滚深潜等文章。 |
+| 更新日志 | [版本索引](/changelog/index.md) | v0.1.0 到 v0.4.0 的版本变更记录。 |
+
 ## 一张总图
 
 ```mermaid
@@ -63,7 +75,7 @@ flowchart TB
 
 ## 学习前准备
 
-- 一台可用于实验的 Linux 主机。快速体验推荐参考 [快速开始](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/quickstart.md) 或 [PVM 部署](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/pvm-deploy.md)。
+- 一台可用于实验的 Linux 主机。快速体验推荐参考 [快速开始](/guide/quickstart.md) 或 [PVM 部署](/guide/pvm-deploy.md)。
 - 基础 Linux 经验：systemd、Docker/Compose、网络端口、磁盘挂载。
 - 基础 Python 经验：大多数 SDK 示例使用 Python，且兼容 E2B 的调用方式。
 - 对容器或虚拟化有基本概念会更顺手，但不是必须。
@@ -72,7 +84,7 @@ flowchart TB
 
 本教程主要整理自：
 
-- 当前仓库的 [README_zh.md](https://github.com/tencentcloud/CubeSandbox/blob/master/README_zh.md)、[中文指南](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/introduction.md)、[架构文档](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/architecture/overview.md) 与 `examples/`。
+- 当前仓库的 [README_zh.md](https://github.com/tencentcloud/CubeSandbox/blob/master/README_zh.md)、[中文指南](/guide/introduction.md)、[架构文档](/architecture/overview.md) 与 `examples/`。
 - 官方 GitHub 仓库：[TencentCloud/CubeSandbox](https://github.com/tencentcloud/CubeSandbox)。
 - 官方 Release 页面：[CubeSandbox Releases](https://cnb.cool/CubeSandbox/CubeSandbox/-/releases)。
 - E2B 上游生命周期语义：[Sandbox auto-resume](https://e2b.dev/docs/sandbox/auto-resume)。

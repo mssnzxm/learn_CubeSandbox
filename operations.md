@@ -51,7 +51,7 @@ http://<控制节点 IP>:12088
 | 网络策略不生效 | network-agent 日志、CubeVS map dump。 |
 | WebUI 无数据 | WebUI 请求、CubeAPI `/cubeapi/v1`、鉴权配置。 |
 
-相关服务管理见 [服务管理与日志](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/service-management.md)。
+相关服务管理见 [服务管理与日志](/guide/service-management.md)。
 
 ## 定位问题的顺序
 
@@ -109,12 +109,12 @@ CubeSandbox 由多个组件共同工作，升级时要避免“控制面已经�
 
 | 问题类型 | 文档 |
 | --- | --- |
-| 部署失败、服务拉不起来 | [部署相关排障](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/deployment.md) |
-| 模板创建失败、模板不可用 | [模板相关排障](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/templates.md) |
-| 局域网网段冲突 | [本地网络 CIDR 冲突](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/local-network-cidr-conflict.md) |
-| Host Mount 权限 | [Host Mount 权限排障](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/host-mount-permissions.md) |
-| WebUI 使用 | [WebUI 控制台](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/webui.md) |
-| 日志与服务 | [服务管理与日志](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/service-management.md) |
+| 部署失败、服务拉不起来 | [部署相关排障](/guide/troubleshooting/deployment.md) |
+| 模板创建失败、模板不可用 | [模板相关排障](/guide/troubleshooting/templates.md) |
+| 局域网网段冲突 | [本地网络 CIDR 冲突](/guide/troubleshooting/local-network-cidr-conflict.md) |
+| Host Mount 权限 | [Host Mount 权限排障](/guide/troubleshooting/host-mount-permissions.md) |
+| WebUI 使用 | [WebUI 控制台](/guide/webui.md) |
+| 日志与服务 | [服务管理与日志](/guide/service-management.md) |
 
 ## 下一步
 

@@ -170,20 +170,20 @@ CubeEgress 审计日志默认在：
 
 生产暴露前至少完成：
 
-- [鉴权](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/authentication.md)。
-- [HTTPS 与域名解析](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/https-and-domain.md)。
-- [限制公开访问](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/restrict-public-access.md)。
-- [网络加固](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/network-hardening.md)。
+- [鉴权](/guide/authentication.md)。
+- [HTTPS 与域名解析](/guide/https-and-domain.md)。
+- [限制公开访问](/guide/restrict-public-access.md)。
+- [网络加固](/guide/network-hardening.md)。
 
 ## 安全学习清单
 
 | 你要理解的问题 | 去哪里看 |
 | --- | --- |
-| L3/L4 出网策略如何合并和下发 | [出网网络策略](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/network-policy.md) |
-| CubeEgress 如何匹配请求和注入凭证 | [安全代理](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/security-proxy.md) |
-| 如何避免服务裸露到公网 | [网络加固](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/network-hardening.md) |
-| 如何配置 API Key | [鉴权](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/authentication.md) |
-| 如何限制 WebUI / CubeAPI 对外访问 | [限制公开访问](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/restrict-public-access.md) |
+| L3/L4 出网策略如何合并和下发 | [出网网络策略](/guide/network-policy.md) |
+| CubeEgress 如何匹配请求和注入凭证 | [安全代理](/guide/security-proxy.md) |
+| 如何避免服务裸露到公网 | [网络加固](/guide/network-hardening.md) |
+| 如何配置 API Key | [鉴权](/guide/authentication.md) |
+| 如何限制 WebUI / CubeAPI 对外访问 | [限制公开访问](/guide/restrict-public-access.md) |
 
 ## 下一步
 

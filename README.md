@@ -1,6 +1,6 @@
 # CubeSandbox 学习教程
 
-这是一个独立的 CubeSandbox 学习教程静态网站，基于 VitePress 构建，可直接部署到 Cloudflare Pages。
+这是一个独立的 CubeSandbox 学习教程静态网站，基于 VitePress 构建，可直接部署到 Cloudflare Pages。站点包含学习路线、指南、架构、开发者文档、博客、关于我们和更新日志等主要栏目。
 
 ## 本地开发
 

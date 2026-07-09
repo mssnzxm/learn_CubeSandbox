@@ -23,7 +23,7 @@ description: 通过官方示例学习 CubeSandbox 在代码解释器、浏览器
 | SWE-bench / RL 训练 | `examples/mini-rl-training` | 隔离环境中的自动编码任务和评测。 |
 | cube-bench | `examples/cube-bench` | 创建/删除延迟压测与分位数报告。 |
 
-完整列表见 [示例项目](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/tutorials/examples.md)。
+完整列表见 [示例项目](/guide/tutorials/examples.md)。
 
 ## 学习顺序建议
 

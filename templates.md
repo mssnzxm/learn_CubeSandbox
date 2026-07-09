@@ -104,7 +104,7 @@ WebUI 的 Template Store 可以安装官方预置模板。学习阶段建议先�
 - Templates：查看状态、节点分布、构建进度。
 - Template Inspection：检查最终请求和模板健康。
 
-相关文档：[WebUI 控制台](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/webui.md)、[模板检查与请求预览](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/template-inspection-and-preview.md)。
+相关文档：[WebUI 控制台](/guide/webui.md)、[模板检查与请求预览](/guide/template-inspection-and-preview.md)。
 
 ## 模板与网络策略
 
@@ -127,7 +127,7 @@ WebUI 的 Template Store 可以安装官方预置模板。学习阶段建议先�
 | HTTPS 出网报证书错误 | 模板是否烘入 CubeEgress CA。 |
 | 沙箱内服务无法访问 | `--expose-port`、服务监听地址、CubeProxy 域名/TLS。 |
 
-深入排障见 [模板相关排障](https://github.com/tencentcloud/CubeSandbox/blob/master/docs/zh/guide/troubleshooting/templates.md)。
+深入排障见 [模板相关排障](/guide/troubleshooting/templates.md)。
 
 ## 下一步
 
