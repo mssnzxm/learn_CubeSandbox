@@ -1,6 +1,7 @@
 node_modules/
+dist/
 .vitepress/cache/
-.vitepress/dist/
+.wrangler/
 .DS_Store
 *.log
 *.tmp

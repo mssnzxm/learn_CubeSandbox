@@ -6,6 +6,7 @@ export default withMermaid(defineConfig({
   description: '系统化学习 CubeSandbox 的独立静态教程网站',
   lang: 'zh-CN',
   cleanUrls: true,
+  outDir: 'dist',
   lastUpdated: true,
   srcExclude: ['**/_template.md'],
   head: [

@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vitepress dev --host 0.0.0.0",
     "build": "vitepress build",
-    "preview": "vitepress preview --host 0.0.0.0"
+    "preview": "npm run build && npx wrangler dev --local --port 8787",
+    "deploy": "npm run build && npx wrangler deploy",
+    "pages:deploy": "npm run build && npx wrangler pages deploy dist --project-name learn-cubesandbox"
   },
   "engines": {
     "node": ">=20"
