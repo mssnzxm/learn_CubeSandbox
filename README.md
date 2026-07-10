@@ -28,9 +28,9 @@ npm run build
 .vitepress/dist
 ```
 
-## Cloudflare Pages Git 部署（推荐）
+## Cloudflare Pages 部署（Git 集成）
 
-本项目按纯静态 VitePress 站点部署，推荐只使用 Cloudflare dashboard 的 Git 集成：Cloudflare 连接 GitHub 仓库后，每次推送到生产分支都会自动安装依赖、执行构建并发布 `.vitepress/dist`。
+本项目按纯静态 VitePress 站点部署，只使用 Cloudflare Pages 的 Git 集成：Cloudflare 连接 GitHub 仓库后，每次推送到生产分支都会自动安装依赖、执行构建并发布 `.vitepress/dist`。不需要 Wrangler，也不需要 `CLOUDFLARE_API_TOKEN`。
 
 在 Cloudflare Pages 创建项目时使用以下配置。关键点是 **Root directory 必须指向本目录**，并且 **Deploy command 留空**。
 
@@ -46,7 +46,16 @@ npm run build
 | Deploy command | 留空 |
 
 > [!IMPORTANT]
-> Cloudflare Pages 的 Git 集成会在构建成功后自动发布静态产物，所以 dashboard 里的 Build command 只写 `npm run build`，Deploy command 留空，不要写 `wrangler deploy` 或 `wrangler pages deploy`。
+> Cloudflare Pages 的 Git 集成会在构建成功后自动发布静态产物，所以 dashboard 里的 Build command 只写 `npm run build`，**Deploy command 必须留空**，不要写 `wrangler deploy` 或 `wrangler pages deploy`。
+
+### 从 Direct Upload 切回 Git 集成时的清理
+
+如果项目之前用过 Direct Upload / 自建 CI 上传（Wrangler + `CLOUDFLARE_API_TOKEN`），切回纯 Git 集成时务必在 Cloudflare dashboard 里做两件事：
+
+1. **清空 Deploy command**：Settings → Builds & deployments → Deploy command 留空。Git 集成会自动发布，任何 `wrangler ... deploy` 命令都不需要；`wrangler deploy` 是 Workers 命令，用在 Pages 项目会报错。
+2. **删除构建环境中的 API Token**：Settings → Environment variables 里删除 `CLOUDFLARE_API_TOKEN`（以及任何为 Direct Upload 添加的 Token）。纯 Git 集成不读取 Token，残留的 Token 既无用又是有风险的长效凭证，应一并清除。
+
+### 常见部署错误
 
 如果日志里出现类似错误：
 
@@ -55,7 +64,7 @@ The directory specified by the "assets.directory" field in your configuration fi
 /opt/buildhome/repo/docs/.vitepress/dist
 ```
 
-说明当前 Cloudflare 项目仍在使用 Wrangler/Workers 部署，或者 Root directory / 输出目录还指向旧的 `docs` 站点。按上表把 Root directory 改到 `learn_CubeSandbox`，Build output directory 改为 `.vitepress/dist`，并清空 Deploy command 后重新部署即可。
+说明 Root directory / 输出目录还指向旧的 `docs` 站点或 Wrangler 配置。按上表把 Root directory 改到 `learn_CubeSandbox`，Build output directory 改为 `.vitepress/dist`，并清空 Deploy command 后重新部署即可。
 
 如果日志里出现类似错误：
 
@@ -64,27 +73,7 @@ It looks like you've run a Workers-specific command in a Pages project.
 For Pages, please run `wrangler pages deploy` instead.
 ```
 
-说明 Cloudflare dashboard 里的 Deploy command 仍然配置成了 `npx wrangler deploy`。这是 Workers 命令，不适用于 Pages 项目。推荐直接清空 Deploy command；如果你必须保留自定义发布命令，则改成：
-
-```bash
-npx wrangler pages deploy .vitepress/dist
-```
-
-## Cloudflare Pages Direct Upload（可选）
-
-如果你不使用 Cloudflare Pages 的 Git 自动部署，而是想在本地或 CI 里通过 Wrangler 手动上传 Pages 产物，则从本目录运行：
-
-```bash
-npm run deploy:pages
-```
-
-对应的 `wrangler.toml` 已将 Pages 构建输出目录配置为：
-
-```toml
-pages_build_output_dir = ".vitepress/dist"
-```
-
-这种方式要求 Cloudflare 项目的工作目录也是本目录；如果从 monorepo 根目录运行 Wrangler，请先 `cd learn_CubeSandbox`，否则 Wrangler 会在错误目录下寻找构建产物。
+说明 Cloudflare dashboard 里的 Deploy command 仍然配置成了 `npx wrangler deploy`。这是 Workers 命令，不适用于 Pages 项目。直接清空 Deploy command 后重新部署即可。
 
 ## 部署配置文件说明
 

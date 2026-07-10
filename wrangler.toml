@@ -1,9 +1,0 @@
-# Cloudflare Pages configuration.
-#
-# Cloudflare Pages Git integration does not need a deploy command. If the
-# dashboard is configured to use this file as the source of truth, the output
-# directory below must match VitePress' build output.
-
-name = "learn-cubesandbox"
-compatibility_date = "2026-07-09"
-pages_build_output_dir = ".vitepress/dist"
