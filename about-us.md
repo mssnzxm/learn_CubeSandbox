@@ -1,35 +1,46 @@
 ---
 title: 关于我们
-description: 腾讯云 IaaS 前沿技术团队介绍。
+description: 微信公众号《有机系统》作者整理的 CubeSandbox 个人学习笔记与教程。
+sidebar: false
 ---
 
 # 关于我们
 
-腾讯云 IaaS 前沿技术团队隶属于腾讯云 IaaS 产品团队，是一支专注于前沿技术探索与核心技术突破的专业技术团队。团队工作范畴涵盖高性能高可用网络、Agent Infra、KVCache、集合通信等多个关键技术领域，目前已成功实现多项核心成果的大规模商业化部署。
+本站不是 CubeSandbox 官方学习教程，也不代表腾讯云或 CubeSandbox 官方团队立场。
 
-## 核心成果
+这是微信公众号《有机系统》作者整理的一份个人学习笔记和学习教程，主要用于记录自己学习 CubeSandbox、AI Agent 沙箱、MicroVM、模板、快照、网络安全和运维实践过程中的理解、实验路径与资料索引。
 
-### Cube Sandbox
+## 为什么整理这个网站
 
-一款专为 AI Agent 设计的极速安全沙箱，具备行业领先的性能优势。该产品已在腾讯云内部函数计算、Agent 沙箱等核心业务中实现大规模落地，高效服务于腾讯内外众多 AI/Agent 头部业务，且已对外开源，助力行业发展。
+CubeSandbox 涉及虚拟化、容器镜像、文件系统 CoW、网络策略、出网代理、E2B 兼容 SDK、WebUI 运维等多个技术面。单独阅读官方文档或源码时，容易在概念、部署路径和实践步骤之间来回跳转。
 
-- 开源地址：[github.com/tencentcloud/CubeSandbox](https://github.com/tencentcloud/CubeSandbox)
+本站希望把这些内容按学习顺序重新组织，形成一条更适合个人学习和复盘的路线：
 
-### HARP 协议栈
+- 先建立基础概念和整体架构模型。
+- 再跑通部署、模板和第一个沙箱。
+- 继续理解生命周期、快照、克隆、回滚、网络和安全代理。
+- 最后再进入源码导读、博客深潜和排障资料。
 
-团队自主研发的多路径可靠传输协议，类似于 AWS SRD。该协议已在腾讯云自研智能网卡中完成部署实现，并成功应用于腾讯云存储系统，覆盖数十万计算节点，实现规模化落地应用。
+## 内容来源
 
-### HARP Tunnel
+本站内容主要参考并整理自：
 
-作为腾讯云下一代 Overlay 协议，可实现接近零损耗的物理网络百毫秒级业务无感避障，目前已在腾讯云虚拟网络中大规模部署，覆盖百万计算节点。相关技术实践已被 NSDI 26 会议录用，对应论文题为：
+- CubeSandbox 开源仓库与官方文档。
+- CubeSandbox 中文指南、架构文档、博客和更新日志。
+- 作者自己的阅读记录、实验笔记和学习理解。
 
-> [*Harp: Improving VPC Network Availability via Efficient Failure Detection and Reroute in Tencent Cloud*](https://www.usenix.org/conference/nsdi26/presentation/hu-jiayu)
+如果你需要权威信息，请以 CubeSandbox 官方仓库和官方文档为准：
 
-## 联系我们
-
-我们热忱欢迎业界同行与我们开展技术交流与深度探讨，共同推动行业技术进步。同时，团队持续广纳英才，诚邀优秀人才加入。
-
-感兴趣的同学可通过以下方式与我们联系：
-
-- 邮箱：[ronyjin@tencent.com](mailto:ronyjin@tencent.com)
 - GitHub：[github.com/tencentcloud/CubeSandbox](https://github.com/tencentcloud/CubeSandbox)
+
+## 联系方式
+
+如果你发现内容错误、链接失效，或者希望交流 CubeSandbox / Agent Infra 相关学习心得，可以通过邮箱联系：
+
+- 邮箱：[mssnzxm@126.com](mailto:mssnzxm@126.com)
+
+## 站点说明
+
+- [联系方式](./contact.md)
+- [隐私政策](./privacy-policy.md)
+- [免责声明](./disclaimer.md)

@@ -57,19 +57,31 @@ The directory specified by the "assets.directory" field in your configuration fi
 
 说明当前 Cloudflare 项目仍在使用 Wrangler/Workers 部署，或者 Root directory / 输出目录还指向旧的 `docs` 站点。按上表把 Root directory 改到 `learn_CubeSandbox`，Build output directory 改为 `.vitepress/dist`，并清空 Deploy command 后重新部署即可。
 
-## Cloudflare Workers / Wrangler 部署（可选）
+如果日志里出现类似错误：
 
-如果你确实要用 Workers Static Assets 或自定义 Deploy command，则从本目录运行：
-
-```bash
-npm run deploy:worker
+```text
+It looks like you've run a Workers-specific command in a Pages project.
+For Pages, please run `wrangler pages deploy` instead.
 ```
 
-对应的 `wrangler.toml` 已将静态资源目录配置为：
+说明 Cloudflare dashboard 里的 Deploy command 仍然配置成了 `npx wrangler deploy`。这是 Workers 命令，不适用于 Pages 项目。推荐直接清空 Deploy command；如果你必须保留自定义发布命令，则改成：
+
+```bash
+npx wrangler pages deploy .vitepress/dist
+```
+
+## Cloudflare Pages Direct Upload（可选）
+
+如果你不使用 Cloudflare Pages 的 Git 自动部署，而是想在本地或 CI 里通过 Wrangler 手动上传 Pages 产物，则从本目录运行：
+
+```bash
+npm run deploy:pages
+```
+
+对应的 `wrangler.toml` 已将 Pages 构建输出目录配置为：
 
 ```toml
-[assets]
-directory = ".vitepress/dist"
+pages_build_output_dir = ".vitepress/dist"
 ```
 
 这种方式要求 Cloudflare 项目的工作目录也是本目录；如果从 monorepo 根目录运行 Wrangler，请先 `cd learn_CubeSandbox`，否则 Wrangler 会在错误目录下寻找构建产物。

@@ -1,14 +1,9 @@
-# Cloudflare Workers Static Assets configuration.
+# Cloudflare Pages configuration.
 #
-# Use this file only when the Cloudflare project is configured as a Workers
-# build or a custom deploy command runs `wrangler deploy` from this directory.
-# For Cloudflare Pages Git integration, leave the deploy command empty and use
-# `.vitepress/dist` as the build output directory in the dashboard.
+# Cloudflare Pages Git integration does not need a deploy command. If the
+# dashboard is configured to use this file as the source of truth, the output
+# directory below must match VitePress' build output.
 
 name = "learn-cubesandbox"
 compatibility_date = "2026-07-09"
-
-[assets]
-directory = ".vitepress/dist"
-html_handling = "auto-trailing-slash"
-not_found_handling = "404-page"
+pages_build_output_dir = ".vitepress/dist"

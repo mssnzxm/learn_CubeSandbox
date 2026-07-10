@@ -73,7 +73,15 @@ export default withMermaid(defineConfig({
       { text: '架构', link: '/architecture/overview' },
       { text: '开发者', link: '/dev/' },
       { text: '博客', link: '/blog/' },
-      { text: '关于我们', link: '/about-us' },
+      {
+        text: '站点信息',
+        items: [
+          { text: '关于我们', link: '/about-us' },
+          { text: '联系方式', link: '/contact' },
+          { text: '隐私政策', link: '/privacy-policy' },
+          { text: '免责声明', link: '/disclaimer' }
+        ]
+      },
       { text: '更新日志', link: '/changelog/' },
       { text: 'GitHub', link: 'https://github.com/tencentcloud/CubeSandbox' }
     ],
@@ -235,6 +243,15 @@ export default withMermaid(defineConfig({
           ]
         },
         {
+          text: '站点信息',
+          items: [
+            { text: '关于我们', link: '/about-us' },
+            { text: '联系方式', link: '/contact' },
+            { text: '隐私政策', link: '/privacy-policy' },
+            { text: '免责声明', link: '/disclaimer' }
+          ]
+        },
+        {
           text: '继续深入',
           items: [
             { text: '场景与集成', link: '/integrations' },
@@ -247,7 +264,7 @@ export default withMermaid(defineConfig({
       { icon: 'github', link: 'https://github.com/tencentcloud/CubeSandbox' }
     ],
     footer: {
-      message: '基于 CubeSandbox 开源项目整理的学习教程。',
+      message: '微信公众号《有机系统》作者整理的个人学习笔记与教程。',
       copyright: 'Released as static learning material for CubeSandbox users.'
     }
   }
