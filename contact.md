@@ -24,6 +24,6 @@ sidebar: false
 
 ## 相关页面
 
-- [关于我们](./about-us.md)
-- [隐私政策](./privacy-policy.md)
-- [免责声明](./disclaimer.md)
+- [关于我们](/about-us)
+- [隐私政策](/privacy-policy)
+- [免责声明](/disclaimer)

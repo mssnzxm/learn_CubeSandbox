@@ -41,6 +41,6 @@ CubeSandbox 涉及虚拟化、容器镜像、文件系统 CoW、网络策略、�
 
 ## 站点说明
 
-- [联系方式](./contact.md)
-- [隐私政策](./privacy-policy.md)
-- [免责声明](./disclaimer.md)
+- [联系方式](/contact)
+- [隐私政策](/privacy-policy)
+- [免责声明](/disclaimer)
